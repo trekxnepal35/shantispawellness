@@ -2,6 +2,7 @@
 import mongoose from "mongoose";
 import path from "path";
 import { fileURLToPath } from "url";
+import dotenv from "dotenv";
 
 /*
 ====================================================
@@ -27,6 +28,37 @@ PROJECT ROOT, regardless of where the
 command is executed from.
 */
 
+
+/*
+====================================================
+LOAD ENVIRONMENT VARIABLES
+====================================================
+
+Production:
+  .env.production
+
+Local development:
+  .env.local
+
+Always loads from the project root.
+====================================================
+*/
+
+const productionEnvPath = path.resolve(
+  __dirname,
+  "../shared/.env.production"
+);
+
+const localEnvPath = path.resolve(
+  __dirname,
+  "../.env.local"
+);
+
+dotenv.config({
+  path: process.env.NODE_ENV === "production"
+    ? productionEnvPath
+    : localEnvPath,
+});
 
 
 
