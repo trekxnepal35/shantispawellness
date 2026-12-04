@@ -43,6 +43,11 @@ Local development:
 Always loads from the project root.
 ====================================================
 */
+/*
+====================================================
+LOAD ENVIRONMENT VARIABLES
+====================================================
+*/
 
 const productionEnvPath = path.resolve(
   __dirname,
@@ -59,6 +64,7 @@ dotenv.config({
     ? productionEnvPath
     : localEnvPath,
 });
+
 
 
 
@@ -86,8 +92,8 @@ if (!process.env.MONGODB_URI) {
 
   console.error("");
 
-  console.error(
-    "Make sure .env.local exists in the project root."
+  console.log(
+    "Make sure the correct environment file exists."
   );
 
   console.error("");
