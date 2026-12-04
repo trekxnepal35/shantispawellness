@@ -49,7 +49,7 @@ export default function EnquiryDetailsPage() {
 
       alert(
         error.message ||
-          "Failed to fetch enquiry"
+        "Failed to fetch enquiry"
       );
 
       router.push("/admin/enquiries");
@@ -99,7 +99,7 @@ export default function EnquiryDetailsPage() {
       if (!response.ok) {
         throw new Error(
           data.message ||
-            "Failed to update status"
+          "Failed to update status"
         );
       }
 
@@ -112,7 +112,7 @@ export default function EnquiryDetailsPage() {
 
       alert(
         error.message ||
-          "Failed to update status"
+        "Failed to update status"
       );
     } finally {
       setUpdating(false);
@@ -149,7 +149,7 @@ export default function EnquiryDetailsPage() {
       if (!response.ok) {
         throw new Error(
           data.message ||
-            "Failed to delete enquiry"
+          "Failed to delete enquiry"
         );
       }
 
@@ -162,7 +162,7 @@ export default function EnquiryDetailsPage() {
 
       alert(
         error.message ||
-          "Failed to delete enquiry"
+        "Failed to delete enquiry"
       );
 
       setDeleting(false);
@@ -453,6 +453,14 @@ export default function EnquiryDetailsPage() {
             label="Country"
             value={
               enquiry.country ||
+              "Not specified"
+            }
+          />
+
+          <DetailItem
+            label="Service Location"
+            value={
+              enquiry.location ||
               "Not specified"
             }
           />

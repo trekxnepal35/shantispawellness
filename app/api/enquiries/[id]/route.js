@@ -222,6 +222,10 @@ export async function PUT(request, { params }) {
       enquiry.country = body.country.trim();
     }
 
+    if (typeof body.location === "string") {
+      enquiry.location = body.location.trim();
+    }
+
     /*
     ========================================
     UPDATE TRIP INFORMATION

@@ -26,7 +26,7 @@ export async function middleware(request) {
   // ALLOW PRIVATE LOGIN PAGE
   // ==========================================
 
-  if (pathname === "/private-admin-entry-7x4p") {
+  if (pathname === "/private-admin-entry-7x5p") {
     return NextResponse.next();
   }
 
@@ -76,7 +76,7 @@ export const config = {
 
   matcher: [
     "/admin/:path*",
-    "/private-admin-entry-7x4p",
+    "/private-admin-entry-7x5p",
   ],
 
 };

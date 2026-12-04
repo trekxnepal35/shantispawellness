@@ -377,14 +377,25 @@ export default async function SpaPage() {
 
                   {page.isBookable && (
 
+                    // <Link
+                    //   href={`/booking?experienceId=${encodeURIComponent(page._id)}&experienceType=${page.experienceType}`}
+                    //   className="mt-5 block rounded-full bg-[#263f33] px-5 py-3 text-center text-sm font-bold uppercase tracking-wider text-white transition hover:bg-[#a58a5e]"
+                    // >
+                    //   Book This Treatment
+                    // </Link>
+
                     <Link
-                      href={`/booking?experienceId=${encodeURIComponent(page._id)}&experienceType=${page.experienceType}`}
+                    href={`/enquiry?experienceId=${encodeURIComponent(page._id)}&experienceType=${page.experienceType}`}
+                   
                       className="mt-5 block rounded-full bg-[#263f33] px-5 py-3 text-center text-sm font-bold uppercase tracking-wider text-white transition hover:bg-[#a58a5e]"
-                    >
-                      Book This Treatment
-                    </Link>
+                  >
+                    Book This Treatment
+                  </Link>
 
                   )}
+
+ 
+                  
 
                 </div>
 

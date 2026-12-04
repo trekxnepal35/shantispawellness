@@ -55,7 +55,7 @@ export default async function FaqsPage() {
                         <div className="flex items-start gap-4">
 
                             <div className="min-w-0 flex-1">
-                                Welcome to <span className="font-bold">Fusion Expeditions Pvt Ltd.</span>
+                                Welcome to <span className="font-bold">Shanti Spa & Wellness Pvt Ltd.</span>
                                 {page.description}
                                 <div className="mt-5 text-base leading-8 text-slate-600">
 
@@ -99,11 +99,11 @@ export default async function FaqsPage() {
 
                                         <div className="mt-4 border-t border-gray-100 pt-4">
 
-                                            <p className="whitespace-pre-line leading-7 text-gray-600">
+                                            <div className="whitespace-pre-line leading-7 text-gray-600">
                                               
                                                 <RichTextContent content={faq.answer}/>
                                                 
-                                            </p>
+                                            </div>
 
                                         </div>
 

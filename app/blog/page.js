@@ -24,7 +24,7 @@ export async function generateMetadata({ searchParams }) {
 
   const title =
     currentPage > 1
-      ? `Nepal Travel Blog - Page ${currentPage} | FUSION EXPEDITIONS`
+      ? `Nepal Travel Blog - Page ${currentPage} | Shanti Spa & Wellness`
       : "Nepal Travel Blog | Trekking Guides, Stories & Travel Tips";
 
   const description =
@@ -54,7 +54,7 @@ export async function generateMetadata({ searchParams }) {
           ? `${baseUrl}/blog?page=${currentPage}`
           : `${baseUrl}/blog`,
 
-      siteName: "FUSION EXPEDITIONS",
+      siteName: "Shanti Spa and Wellness",
 
       type: "website",
 
@@ -259,7 +259,7 @@ export default async function BlogPage({
 
       "@type": "WebSite",
 
-      name: "FUSION EXPEDITIONS",
+      name: "Shanti Spa and Wellness",
 
       url: baseUrl,
 
@@ -282,8 +282,8 @@ export default async function BlogPage({
 
     name:
       currentPage > 1
-        ? `FUSION EXPEDITIONS Blog - Page ${currentPage}`
-        : "FUSION EXPEDITIONS Blog",
+        ? `Shanti Spa and Wellness Blog - Page ${currentPage}`
+        : "Shanti Spa and Wellness Blog",
 
     itemListElement:
       blogs.map(

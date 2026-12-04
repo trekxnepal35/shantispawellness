@@ -90,7 +90,7 @@ export async function generateMetadata({ params }) {
 
   if (!blog) {
     return {
-      title: "Blog Not Found | FUSION EXPEDITIONS",
+      title: "Blog Not Found | Shanti Spa and Wellness",
 
       description:
         "The requested blog article could not be found.",
@@ -119,12 +119,12 @@ export async function generateMetadata({ params }) {
   const title =
     seo.metaTitle?.trim() ||
     blog.title ||
-    "FUSION EXPEDITIONS Blog | FUSION EXPEDITIONS";
+    "Shanti Spa and Wellness Blog | Shanti Spa and Wellness";
 
   const description =
     seo.metaDescription?.trim() ||
     blog.description?.trim() ||
-    "Read trekking guides, travel stories, and useful travel tips from FUSION EXPEDITIONS.";
+    "Read trekking guides, travel stories, and useful travel tips from Shanti Spa and Wellness.";
 
   const keywords = Array.isArray(seo.keywords)
     ? seo.keywords.filter(
@@ -223,7 +223,7 @@ export async function generateMetadata({ params }) {
 
       url: canonicalUrl,
 
-      siteName: "FUSION EXPEDITIONS",
+      siteName: "Shanti Spa and Wellness",
 
       type: "article",
 
@@ -234,7 +234,7 @@ export async function generateMetadata({ params }) {
               url: ogImage,
               alt:
                 blog.title ||
-                "FUSION EXPEDITIONS Blog",
+                "Shanti Spa and Wellness Blog",
             },
           ],
         }

@@ -184,7 +184,7 @@ export default function AdminDashboard() {
         </h1>
 
         <p className="mt-2 text-gray-600">
-          Manage your Trek Nepal website from one place.
+          Manage your Shanti Spa & Wellness website from one place.
         </p>
       </section>
 
@@ -266,7 +266,7 @@ export default function AdminDashboard() {
             </h3>
 
             <p className="mt-1 text-sm text-gray-500">
-              Add and manage Trek, Tour, Climbing, Adventure,
+              Add and manage Spa, Wellness,
               and other page types.
             </p>
           </Link>
@@ -284,7 +284,7 @@ export default function AdminDashboard() {
             </h3>
 
             <p className="mt-1 text-sm text-gray-500">
-              Create a new Trek, Tour, Climbing, Adventure,
+              Create a new Spa, Wellness,
               or General page.
             </p>
           </Link>
@@ -371,8 +371,7 @@ export default function AdminDashboard() {
             </h3>
 
             <p className="mt-2 text-sm leading-6 text-gray-600">
-              Create Trek, Tour, Climbing, Adventure, Expedition,
-              Hiking, or any future page type.
+              Create Spa, Wellness, or any future page type.
             </p>
 
             <Link
@@ -433,7 +432,7 @@ export default function AdminDashboard() {
           PAGE TYPE + REGION LOGIC
       ========================================= */}
 
-      <section className="rounded-xl border border-blue-100 bg-blue-50 p-6">
+      {/* <section className="rounded-xl border border-blue-100 bg-blue-50 p-6">
         <h2 className="text-lg font-semibold text-gray-900">
           Page Structure
         </h2>
@@ -505,7 +504,7 @@ export default function AdminDashboard() {
             </tbody>
           </table>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 }

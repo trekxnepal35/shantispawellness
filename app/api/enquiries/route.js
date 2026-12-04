@@ -147,6 +147,7 @@ export async function POST(request) {
       email,
       phone,
       country,
+      location,
       numberOfPeople,
       preferredDate,
       message,
@@ -203,6 +204,16 @@ export async function POST(request) {
         {
           success: false,
           message: "Phone number is required",
+        },
+        { status: 400 }
+      );
+    }
+
+    if (!location?.trim()) {
+      return NextResponse.json(
+        {
+          success: false,
+          message: "Service location is required",
         },
         { status: 400 }
       );
@@ -331,6 +342,7 @@ export async function POST(request) {
       email: email.trim().toLowerCase(),
       phone: phone.trim(),
       country: country?.trim() || "",
+      location: location.trim(),
       numberOfPeople: Number(numberOfPeople),
       preferredDate: preferredDate
         ? new Date(preferredDate)
@@ -362,6 +374,7 @@ export async function POST(request) {
       const safeEmail = escapeHTML(email.trim());
       const safePhone = escapeHTML(phone.trim());
       const safeCountry = escapeHTML(country?.trim() || "Not provided");
+      const safeLocation = escapeHTML(location.trim());
       const safePeople = escapeHTML(Number(numberOfPeople));
       const safeDate = escapeHTML(
         preferredDate || "Not specified"
@@ -421,6 +434,10 @@ export async function POST(request) {
               <td style="padding: 10px; border: 1px solid #ddd;"><strong>Country</strong></td>
               <td style="padding: 10px; border: 1px solid #ddd;">${safeCountry}</td>
             </tr>
+            <tr>
+            <td style="padding: 10px; border: 1px solid #ddd;"><strong>Service Location</strong></td>
+            <td style="padding: 10px; border: 1px solid #ddd;">${safeLocation}</td>
+          </tr>
             <tr>
               <td style="padding: 10px; border: 1px solid #ddd;"><strong>Number of People</strong></td>
               <td style="padding: 10px; border: 1px solid #ddd;">${safePeople}</td>

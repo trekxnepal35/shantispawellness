@@ -83,9 +83,9 @@ export default function EnquiriesAdminPage() {
         current.map((enquiry) =>
           enquiry._id === id
             ? {
-                ...enquiry,
-                status,
-              }
+              ...enquiry,
+              status,
+            }
             : enquiry
         )
       );
@@ -484,6 +484,18 @@ export default function EnquiriesAdminPage() {
 
                         <p className="font-medium text-gray-800">
                           {enquiry.country}
+                        </p>
+                      </div>
+                    )}
+
+                    {enquiry.location && (
+                      <div>
+                        <p className="text-xs text-gray-500">
+                          Service Location
+                        </p>
+
+                        <p className="font-semibold text-gray-900">
+                          {enquiry.location}
                         </p>
                       </div>
                     )}

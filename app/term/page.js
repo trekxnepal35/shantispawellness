@@ -55,7 +55,7 @@ export default async function TermsPage() {
                         <div className="flex items-start gap-4">
 
                             <div className="whitespace-pre-line text-justify min-w-0 flex-1">
-                            Welcome to <span className="font-bold">Fusion Expeditions Pvt Ltd.</span> 
+                            Welcome to <span className="font-bold">Shanti Spa & Wellness Pvt Ltd.</span> 
                                 {page.description}
                                 <div className="mt-5 text-base leading-8 text-slate-600">
 

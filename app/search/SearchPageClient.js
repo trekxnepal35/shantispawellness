@@ -487,6 +487,24 @@ export default function SearchPageClient() {
       return `/tours/${slug}`;
 
     }
+    /*
+    SPA
+    */
+
+    if (type === "spa") {
+
+      return `/spa/${slug}`;
+
+    }
+    /*
+    Wellness
+    */
+
+    if (type === "wellness") {
+
+      return `/wellness/${slug}`;
+
+    }
 
 
     /*

@@ -53,6 +53,11 @@ const EnquirySchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
+    location: {
+      type: String,
+      required: true,
+      trim: true,
+    },
 
     // ================================
     // TRIP INFORMATION

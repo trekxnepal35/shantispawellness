@@ -197,6 +197,21 @@ export default function AdminLayout({ children }) {
                 </span>
               </Link>
 
+              {/* GOOGLE REVIEWS */}
+
+              <Link
+                href="/admin/google-reviews"
+                className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium text-gray-700 transition hover:bg-gray-100 hover:text-gray-900"
+              >
+                <span className="text-lg">
+                  ⭐
+                </span>
+
+                <span>
+                  Google Reviews
+                </span>
+              </Link>
+
 
               {/* BOOKINGS */}
 

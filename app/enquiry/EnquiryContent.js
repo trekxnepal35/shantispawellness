@@ -50,6 +50,7 @@ export default function EnquiryContent() {
     email: "",
     phone: "",
     country: "",
+    location: "",
     numberOfPeople: 1,
     preferredDate: "",
     message: "",
@@ -82,7 +83,7 @@ export default function EnquiryContent() {
         if (!response.ok || !result.success) {
           throw new Error(
             result.message ||
-              "Failed to load experience"
+            "Failed to load experience"
           );
         }
 
@@ -136,7 +137,7 @@ export default function EnquiryContent() {
 
         setError(
           err.message ||
-            "Failed to load experience."
+          "Failed to load experience."
         );
       } finally {
         setLoading(false);
@@ -238,6 +239,8 @@ export default function EnquiryContent() {
             phone: formData.phone,
 
             country: formData.country,
+            
+            location: formData.location,
 
             numberOfPeople:
               Number(formData.numberOfPeople),
@@ -255,7 +258,7 @@ export default function EnquiryContent() {
       if (!response.ok || !result.success) {
         throw new Error(
           result.message ||
-            "Failed to submit enquiry."
+          "Failed to submit enquiry."
         );
       }
 
@@ -268,7 +271,7 @@ export default function EnquiryContent() {
 
       setError(
         err.message ||
-          "Something went wrong. Please try again."
+        "Something went wrong. Please try again."
       );
     } finally {
       setSubmitting(false);
@@ -555,6 +558,29 @@ export default function EnquiryContent() {
                   />
                 </div>
 
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    Service Location *
+                  </label>
+
+                  <select
+                    name="location"
+                    value={formData.location}
+                    onChange={handleChange}
+                    required
+                    className="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+                  >
+                    <option value="">Select Service Location</option>
+                    <option value="The Malla Hotel">The Malla Hotel</option>
+                    <option value="Kantipur Village Hotel">Kantipur Village Hotel</option>
+                    <option value="Tradition Hotel and Spa">Tradition Hotel and Spa</option>
+                    <option value="Veda Heritage Hotel and Spa">Veda Heritage Hotel and Spa</option>
+                    <option value="Thamel, Kathmandu, Nepal">Thamel, Kathmandu, Nepal</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+
               </div>
 
               {/* ============================
@@ -618,7 +644,7 @@ export default function EnquiryContent() {
                   value={formData.message}
                   onChange={handleChange}
                   rows="6"
-                  placeholder="Tell us about your requirements, questions, preferred itinerary, group details, or anything else..."
+                  placeholder="Tell us about your requirements, questions, group details, or anything else..."
                   className="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none resize-y focus:ring-2 focus:ring-blue-500"
                 />
               </div>

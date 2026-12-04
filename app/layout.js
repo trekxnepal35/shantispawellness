@@ -299,12 +299,12 @@ export default async function RootLayout({
 
 
                   <li>
-                    ✉️ shantispawellness@gmail.com
+                    ✉️ ayurkeshav@gmail.com
                   </li>
 
 
                   <li>
-                    📞 +977 9851-------
+                    📞 +977 9804995917
                   </li>
 
                 </ul>
@@ -350,7 +350,7 @@ export default async function RootLayout({
 
                   {/* WhatsApp */}
                   <Link
-                    href="https://api.whatsapp.com/send?phone=9851432432"
+                    href="https://api.whatsapp.com/send?phone=9804995917"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-green-500 text-2xl hover:scale-110 transition-transform"

@@ -7,9 +7,9 @@ import { resolveImage } from "@/lib/imageResolver";
 import RichTextContent from "@/app/components/RichTextContent";
 
 export const metadata = {
-  title: "Our Team | WildPath",
+  title: "Our Team | Spa and Wellness",
   description:
-    "Meet the people behind WildPath and learn about the team supporting your adventures.",
+    "Meet the people behind Spa and Wellness and learn about the team supporting your Wellness.",
 };
 
 async function getTeamMembers() {
@@ -61,7 +61,7 @@ export default async function TeamPage() {
       <section className="bg-emerald-950 px-4 py-16 text-center text-white sm:py-20">
         <div className="mx-auto max-w-4xl">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-emerald-300">
-            The People Behind WildPath
+            The People Behind Spa and Wellness
           </p>
 
           <h1 className="text-3xl font-bold sm:text-4xl lg:text-5xl">

@@ -519,14 +519,14 @@ Array.isArray(page.images)
 
                   {/* BOOKING BUTTON */}
 
-                  {canBook && (
+                  {/* {canBook && (
                     <Link
                       href={`/booking?experienceId=${page._id.toString()}&experienceType=${experienceType}`}
                       className="mt-6 block rounded-lg bg-[#263f33] px-4 py-3 text-center font-semibold text-white transition hover:bg-[#a58a5e]"
                     >
                       Book This Treatment
                     </Link>
-                  )}
+                  )} */}
 
 
                   {/* ENQUIRY BUTTON */}
@@ -537,7 +537,7 @@ Array.isArray(page.images)
                       canBook ? "mt-3" : "mt-6"
                     }`}
                   >
-                    Make an Enquiry
+                   Book This Treatment
                   </Link>
 
                 </div>

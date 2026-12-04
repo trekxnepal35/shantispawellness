@@ -48,7 +48,7 @@ return ( <header
         "
       >
         <img
-          src="/logo.jpeg"
+          src="/shantilogo.png"
           alt="Office Logo"
           className="
             w-20

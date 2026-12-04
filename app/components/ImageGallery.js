@@ -19,17 +19,17 @@ export default function ImageGallery({
 
   const normalizedImages = Array.isArray(images)
     ? images
-        .map((image) => ({
-          url:
-            typeof image === "string"
-              ? image
-              : image?.url || "",
-          alt:
-            typeof image === "string"
-              ? fallbackAlt
-              : image?.alt || fallbackAlt,
-        }))
-        .filter((image) => image.url)
+      .map((image) => ({
+        url:
+          typeof image === "string"
+            ? image
+            : image?.url || "",
+        alt:
+          typeof image === "string"
+            ? fallbackAlt
+            : image?.alt || fallbackAlt,
+      }))
+      .filter((image) => image.url)
     : [];
 
   /*
@@ -47,6 +47,19 @@ export default function ImageGallery({
       alt: fallbackAlt,
     });
   }
+
+  /*
+=========================================
+PRELOAD ALL GALLERY IMAGES
+=========================================
+*/
+
+  useEffect(() => {
+    normalizedImages.forEach((image) => {
+      const img = new Image();
+      img.src = image.url;
+    });
+  }, [images]);
 
   /*
   =========================================
@@ -87,34 +100,15 @@ export default function ImageGallery({
 
   function changeImage(index, source) {
     if (
-      normalizedImages.length <= 1
+      normalizedImages.length <= 1 ||
+      index === currentIndex
     ) {
       return;
     }
 
-    /*
-    -----------------------------------------
-    CLEAR PREVIOUS TIMER
-    -----------------------------------------
-    */
-
     if (transitionTimer.current) {
-      clearTimeout(
-        transitionTimer.current
-      );
+      clearTimeout(transitionTimer.current);
     }
-
-    /*
-    =========================================
-    THUMBNAIL / NEXT / PREVIOUS
-    =========================================
-
-    Manual navigation:
-
-    - expand
-    - autoplay continues
-    =========================================
-    */
 
     if (
       source === "thumbnail" ||
@@ -123,43 +117,31 @@ export default function ImageGallery({
     ) {
       setIsExpanded(true);
       setIsPaused(false);
-      setIsTransitioning(true);
-
-      transitionTimer.current =
-        setTimeout(() => {
-          setCurrentIndex(index);
-
-          transitionTimer.current =
-            setTimeout(() => {
-              setIsTransitioning(false);
-            }, 500);
-        }, 400);
-
-      return;
     }
 
-    /*
-    =========================================
-    AUTOPLAY
-    =========================================
+    const nextImage = new Image();
 
-    Autoplay keeps whatever height state
-    is currently active.
-    =========================================
-    */
+    nextImage.src = normalizedImages[index].url;
 
-    if (source === "autoplay") {
+    const updateImage = () => {
       setIsTransitioning(true);
 
-      transitionTimer.current =
-        setTimeout(() => {
-          setCurrentIndex(index);
+      // Change image immediately after preload
+      setCurrentIndex(index);
 
-          transitionTimer.current =
-            setTimeout(() => {
-              setIsTransitioning(false);
-            }, 500);
-        }, 400);
+      transitionTimer.current = setTimeout(() => {
+        setIsTransitioning(false);
+      }, 700);
+    };
+
+    if (nextImage.complete && nextImage.naturalWidth > 0) {
+      updateImage();
+    } else {
+      nextImage.onload = updateImage;
+
+      nextImage.onerror = () => {
+        setIsTransitioning(false);
+      };
     }
   }
 
@@ -180,7 +162,7 @@ export default function ImageGallery({
     const interval = setInterval(() => {
       const nextIndex =
         currentIndex ===
-        normalizedImages.length - 1
+          normalizedImages.length - 1
           ? 0
           : currentIndex + 1;
 
@@ -231,7 +213,7 @@ export default function ImageGallery({
   function showNext() {
     const nextIndex =
       currentIndex ===
-      normalizedImages.length - 1
+        normalizedImages.length - 1
         ? 0
         : currentIndex + 1;
 
@@ -397,10 +379,9 @@ export default function ImageGallery({
         transition-[height]
         duration-700
         ease-in-out
-        ${
-          isExpanded
-            ? "h-[750px]"
-            : "h-[510px]"
+        ${isExpanded
+          ? "h-[750px]"
+          : "h-[610px]"
         }
       `}
     >
@@ -421,10 +402,9 @@ export default function ImageGallery({
           overflow-hidden
           transition-colors
           duration-700
-          ${
-            isExpanded
-              ? "bg-black"
-              : "bg-gray-900"
+          ${isExpanded
+            ? "bg-black"
+            : "bg-gray-900"
           }
         `}
       >
@@ -436,30 +416,28 @@ export default function ImageGallery({
             "Gallery image"
           }
           className={`
-            transition-all
+            transition-transform
             duration-700
             ease-in-out
 
-            ${
-              isExpanded
-                ? `
+            ${isExpanded
+              ? `
                   max-h-full
                   max-w-full
                   h-auto
                   w-auto
                   object-contain
                 `
-                : `
+              : `
                   h-full
                   w-full
                   object-cover
                 `
             }
 
-            ${
-              isTransitioning
-                ? "scale-[1.02] opacity-0"
-                : "scale-100 opacity-70"
+            ${isTransitioning
+              ? "scale-[1.02] opacity-100"
+              : "scale-100 opacity-100"
             }
           `}
         />
@@ -484,10 +462,9 @@ export default function ImageGallery({
           z-10
           transition-colors
           duration-700
-          ${
-            isExpanded
-              ? "bg-black/10"
-              : "bg-black/40"
+          ${isExpanded
+            ? "bg-black/10"
+            : "bg-black/40"
           }
         `}
       />
@@ -609,8 +586,8 @@ export default function ImageGallery({
           {isPaused
             ? "Slideshow paused"
             : isExpanded
-            ? "Slideshow playing • Actual image"
-            : "Slideshow playing"}
+              ? "Slideshow playing • Actual image"
+              : "Slideshow playing"}
         </div>
       )}
 
@@ -644,9 +621,8 @@ export default function ImageGallery({
                 onClick={() =>
                   selectImage(index)
                 }
-                aria-label={`View image ${
-                  index + 1
-                }`}
+                aria-label={`View image ${index + 1
+                  }`}
                 className={`
                   h-14
                   w-20
@@ -656,10 +632,9 @@ export default function ImageGallery({
                   border-2
                   transition-all
                   duration-500
-                  ${
-                    index === currentIndex
-                      ? "scale-105 border-white"
-                      : "border-transparent opacity-70 hover:scale-105 hover:opacity-100"
+                  ${index === currentIndex
+                    ? "scale-105 border-white"
+                    : "border-transparent opacity-70 hover:scale-105 hover:opacity-100"
                   }
                 `}
               >

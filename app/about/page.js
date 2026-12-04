@@ -4,9 +4,9 @@ import { resolvePageImage } from "@/lib/imageResolver";
 import RichTextContent from "../components/RichTextContent";
 
 export const metadata = {
-  title: "About Us | FUSION EXPEDITIONS",
+  title: "About Us | Shanti Spa and Wellness",
   description:
-    "Learn more about Trek Nepal, our team, and our commitment to creating memorable trekking, touring, climbing, and adventure experiences in Nepal.",
+  "Discover the best of spa and wellness in Nepal with relaxing spa treatments, traditional Ayurvedic therapies, yoga, meditation, and holistic wellness experiences. Rejuvenate your mind, body, and soul in Nepal.",
 };
 
 async function getAboutPage() {
