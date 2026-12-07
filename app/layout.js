@@ -20,26 +20,40 @@ WEBSITE METADATA
 =========================================
 */
 
-export const metadata = {
 
+export const metadata = {
   title: {
     default:
-      "Shanti Spa & Wellness |  Spa & Wellness",
+      "Shanti Spa & Wellness | Spa in Thamel, Kathmandu, Nepal",
     template:
       "%s | Shanti Spa & Wellness",
   },
 
-
   description:
-    "Discover unforgettable trekking adventures, cultural tours and Himalayan experiences across Nepal.",
+    "Experience relaxation and rejuvenation at Shanti Spa & Wellness, a welcoming spa in Thamel, Kathmandu, Nepal. Discover soothing spa treatments, massage therapies and holistic wellness experiences.",
 
-
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "any" },
+        { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      ],
+      apple: [
+        { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+      ],
+    },
   keywords: [
-    " Spa & Wellness",
-    "Spa & Wellness",    
-    "Nepal adventure",
+    "Shanti Spa & Wellness",
+    "Spa in Thamel",
+    "Best Spa in Thamel Kathmandu",
+    "Spa in Kathmandu Nepal",
+    "Massage in Thamel",
+    "Massage Spa in Kathmandu",
+    "Wellness Centre in Kathmandu",
+    "Spa and Wellness Kathmandu",
+    "Relaxation Spa in Kathmandu",
+    "Holistic Wellness Nepal",
+    "Spa Treatments in Thamel",
   ],
-
 
   authors: [
     {
@@ -47,82 +61,61 @@ export const metadata = {
     },
   ],
 
+  creator: "Shanti Spa & Wellness",
 
-  creator:
-    "Shanti Spa & Wellness",
+  publisher: "Shanti Spa & Wellness",
 
-
-  publisher:
-    "Shanti Spa & Wellness",
-
-
-  metadataBase:
-    new URL(
-      process.env.NEXT_PUBLIC_SITE_URL ||
-      "http://localhost:3000"
-    ),
-
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ||
+      "https://www.shantispawellness.com"
+  ),
 
   alternates: {
     canonical: "/",
   },
 
-
   openGraph: {
-
     type: "website",
-
     locale: "en_US",
-
-    siteName:
-      " Shanti Spa & Wellness ",
-
+    siteName: "Shanti Spa & Wellness",
     title:
-      " Shanti Spa & Wellness |  Spa & Wellness",
-
+      "Shanti Spa & Wellness | Spa in Thamel, Kathmandu",
     description:
-      "Explore Nepal's  Spa & Wellness",
-
+      "Relax, recharge and reconnect at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal. Explore spa treatments, massage therapies and holistic wellness experiences.",
     url: "/",
+    images: [
+      {
+        url: "/images/shanti-spa-hero.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Shanti Spa & Wellness in Thamel, Kathmandu, Nepal",
+      },
+    ],
   },
-
 
   twitter: {
-
-    card:
-      "summary_large_image",
-
+    card: "summary_large_image",
     title:
-      "Shanti Spa & Wellness |  Spa & Wellness",
-
+      "Shanti Spa & Wellness | Spa in Thamel, Kathmandu",
     description:
-      "Discover unforgettable  Spa & Wellness",
+      "Discover relaxing spa treatments, massage therapies and holistic wellness experiences in Thamel, Kathmandu, Nepal.",
+    images: ["/images/shanti-spa-hero.jpg"],
   },
 
-
   robots: {
-
     index: true,
-
     follow: true,
 
     googleBot: {
-
       index: true,
-
       follow: true,
-
-      "max-image-preview":
-        "large",
-
-      "max-snippet":
-        -1,
-
-      "max-video-preview":
-        -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
     },
   },
 };
+
 
 
 /*
@@ -197,7 +190,7 @@ export default async function RootLayout({
                 </Link>
 
 
-                <p className="mt-6 max-w-md leading-7 text-slate-400">
+                <p className="mt-6 text-justify max-w-md leading-7 text-slate-400">
 
                 Rejuvenating spa treatments, and wellness services to refresh your body and mind. Experience relaxation, comfort, and holistic care.
 

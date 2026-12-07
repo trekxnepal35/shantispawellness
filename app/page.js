@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import RichTextContent from "./components/RichTextContent";
+import LocalBusinessSchema from "@/app/components/SEO/LocalBusinessSchema";
 
 
 
@@ -255,8 +256,9 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen bg-[#faf8f3] text-[#26382f]">
-
+     
       {/* HERO */}
+      <LocalBusinessSchema/>
       <section className="relative flex min-h-[430px] items-center overflow-hidden bg-[#203b32]">
 
 
@@ -287,10 +289,8 @@ export default function HomePage() {
                 </span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-lg leading-9 text-white/80 sm:text-xl">
-                Step away from the everyday and rediscover a sense of calm.
-                Experience thoughtful therapies, restorative rituals and
-                personalised wellness in a peaceful sanctuary.
+              <p className="mt-8 max-w-2xl text-justify text-lg leading-9 text-white/80 sm:text-xl">
+              Discover a peaceful space for relaxation and rejuvenation in Thamel, Kathmandu, Nepal. Experience soothing spa treatments, massage therapies and holistic wellness designed to restore balance to your body and mind.
               </p>
 
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -364,13 +364,13 @@ export default function HomePage() {
           </div>
 
           <div>
-            <p className="text-lg leading-9 text-stone-600">
+            <p className="text-lg text-justify leading-9 text-stone-600">
               At Shanti, wellness is more than a treatment. It is time
               dedicated to yourself — a chance to slow down, reconnect
               and restore your natural sense of balance.
             </p>
 
-            <p className="mt-5 leading-8 text-stone-600">
+            <p className="mt-5 text-justify leading-8 text-stone-600">
               Our experiences are designed around relaxation, mindful
               care and personal wellbeing. Discover a peaceful space
               where every visit becomes an opportunity to feel renewed.
@@ -522,7 +522,7 @@ export default function HomePage() {
         id="spa"
         className="bg-[#faf8f3] px-6 py-24 lg:px-8"
       >
-        <div className="mx-auto max-w-full">
+        <div className="mx-auto text-justify max-w-full">
 
           <SectionHeading
             eyebrow="The Art of Relaxation"
@@ -893,7 +893,7 @@ export default function HomePage() {
                 Every Moment, Every Experience, Every Review Matters.
               </h3>
 
-              <p className="mx-auto mt-5 max-w-full leading-8 text-stone-600">
+              <p className="mx-auto text-justify mt-5 max-w-full leading-8 text-stone-600">
                 Have you enjoyed a relaxing treatment or wellness
                 experience at Shanti? Share your experience with us
                 on Google. Your kind words help others discover their
@@ -940,7 +940,7 @@ export default function HomePage() {
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl leading-8 text-stone-600">
+          <p className="mx-auto text-justify mt-6 max-w-2xl leading-8 text-stone-600">
             Discover a calmer way to care for yourself.
             Explore Shanti wellness experiences and find the
             treatment that feels right for you.
