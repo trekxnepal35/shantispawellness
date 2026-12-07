@@ -433,17 +433,17 @@ export default async function RootLayout({
                 "https://schema.org",
 
               "@type":
-                "TravelAgency",
+                "Spa and Wellness",
 
               name:
                 "Shanti Spa & Wellness",
 
               description:
-                "Shanti Spa & Wellness trekking and tour company offering Himalayan adventures and travel experiences.",
+                "Experience relaxation and rejuvenation at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal. Discover soothing spa treatments, massage therapies and holistic wellness experiences.",
 
               url:
                 process.env.NEXT_PUBLIC_SITE_URL ||
-                "http://localhost:3000",
+                "https://www.shantispawellness.com",
 
               address: {
 

@@ -1291,7 +1291,7 @@ function PopularExperiences({
           <p className="line-clamp-2 leading-7 text-slate-600">
 
             {current.description ||
-              "Discover an unforgettable Nepal adventure."}
+              "Discover a restorative wellness experience at Shanti."}
 
           </p>
 
