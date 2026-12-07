@@ -433,7 +433,7 @@ export default async function RootLayout({
                 "https://schema.org",
 
               "@type":
-                "Spa and Wellness",
+                "DaySpa",
 
               name:
                 "Shanti Spa & Wellness",
