@@ -72,12 +72,12 @@ export async function generateMetadata({ params }) {
 
   const title =
     page.seo?.metaTitle ||
-    `${page.title} | FUSION EXPEDITIONS`;
+    `${page.title} | Wellness in Thamel, Kathmandu, Nepal`;
 
   const description =
     page.seo?.metaDescription ||
     page.description ||
-    `Discover ${page.title} with FUSION EXPEDITIONS.`;
+    `Discover ${page.title} with Shanti Spa and Wellness.`;
 
   // Resolve the page's main image for social sharing.
   const mainImage = await resolvePageImage(page);

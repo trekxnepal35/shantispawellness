@@ -15,7 +15,7 @@ export async function generateMetadata({ searchParams }) {
 
   const baseUrl =
     process.env.baseUrl ||
-    "http://localhost:3000";
+    "https://shantispawellness.com";
 
   const params = await searchParams;
 
@@ -24,11 +24,11 @@ export async function generateMetadata({ searchParams }) {
 
   const title =
     currentPage > 1
-      ? `Nepal Travel Blog - Page ${currentPage} | Shanti Spa & Wellness`
-      : "Nepal Travel Blog | Trekking Guides, Stories & Travel Tips";
+      ? `Spa and Wellness Blog - Page ${currentPage} | Shanti Spa & Wellness`
+      : "Spa and Wellness Blog | Experience relaxation and rejuvenation at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal.";
 
   const description =
-    "Discover Nepal travel stories, trekking guides, destination information, travel tips, and experiences from Nepal.";
+    "Discover a peaceful space for relaxation and rejuvenation in Thamel, Kathmandu, Nepal.";
 
   return {
 
@@ -244,11 +244,11 @@ export default async function BlogPage({
 
     name:
       currentPage > 1
-        ? `Nepal Travel Blog - Page ${currentPage}`
-        : "Nepal Travel Blog | Trekking Guides, Stories & Travel Tips",
+        ? `Thamel, Kathmandu,Nepal Spa and Wellness Blog - Page ${currentPage}`
+        : "Thamel, Kathmandu,Nepal Spa and Wellness  Blog | Experience relaxation and rejuvenation at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal.",
 
     description:
-      "Discover Nepal travel stories, trekking guides, destination information, travel tips, and experiences from Nepal.",
+      "Discover a peaceful space for relaxation and rejuvenation in Thamel, Kathmandu, Nepal.",
 
     url:
       currentPage > 1

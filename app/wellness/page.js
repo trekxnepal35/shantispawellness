@@ -7,9 +7,9 @@ import { resolveImage } from "@/lib/imageResolver";
 import RichTextContent from "@/app/components/RichTextContent";
 
 export const metadata = {
-    title: "Wellness & Rejuvenation | FUSION EXPEDITIONS",
+    title: "Shanti Spa & Wellness | Spa in Thamel, Kathmandu, Nepal",
     description:
-        "Discover nature-inspired wellness experiences, programs, and retreats with FUSION EXPEDITIONS.",
+        "Experience relaxation and rejuvenation at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal..",
 };
 
 async function getWellnessPages() {
