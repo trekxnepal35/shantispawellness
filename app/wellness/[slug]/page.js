@@ -266,26 +266,26 @@ export default async function WellnessDetailPage({ params }) {
               label: "Highlight",
               icon: "⭐",
             },
-            {
-              id: "itinerary",
-              label: "Itinerary",
-              icon: "🗓️",
-            },
-            {
-              id: "page-information",
-              label: "page Information",
-              icon: "ℹ️",
-            },
-            {
-              id: "included",
-              label: "What's Included",
-              icon: "✓",
-            },
-            {
-              id: "excluded",
-              label: "What's Not Included",
-              icon: "×",
-            },
+            // {
+            //   id: "itinerary",
+            //   label: "Itinerary",
+            //   icon: "🗓️",
+            // },
+            // {
+            //   id: "page-information",
+            //   label: "page Information",
+            //   icon: "ℹ️",
+            // },
+            // {
+            //   id: "included",
+            //   label: "What's Included",
+            //   icon: "✓",
+            // },
+            // {
+            //   id: "excluded",
+            //   label: "What's Not Included",
+            //   icon: "×",
+            // },
             {
               id: "important-information",
               label: "Important Information",
@@ -461,14 +461,14 @@ export default async function WellnessDetailPage({ params }) {
                   </p>
                 )}
 
-                {canBook && (
+                {/* {canBook && (
                   <Link
                     href={`/booking?experienceId=${page._id.toString()}&experienceType=${experienceType}`}
                     className="mt-6 block rounded-lg bg-gray-900 px-4 py-3 text-center font-semibold text-white transition hover:bg-gray-700"
                   >
                     Book This Experience
                   </Link>
-                )}
+                )} */}
 
 
                 {/* ================================
@@ -554,7 +554,7 @@ export default async function WellnessDetailPage({ params }) {
                               href={`/booking?experienceId=${page._id}&experienceType=${experienceType}&departureId=${departure._id}`}
                               className="mt-4 block rounded-lg bg-emerald-600 px-4 py-3 text-center font-semibold text-white transition hover:bg-emerald-700"
                             >
-                              Book This Departure
+                              Book This Offer
                             </Link>
                           </div>
                         );
@@ -569,7 +569,7 @@ export default async function WellnessDetailPage({ params }) {
                   className={`block rounded-lg border border-gray-300 px-4 py-3 text-center font-semibold text-gray-900 transition hover:bg-gray-100 ${canBook ? "mt-3" : "mt-6"
                     }`}
                 >
-                  Make an Enquiry
+                   Book This Treatment
                 </Link>
               </div>
             </aside>

@@ -453,7 +453,7 @@ export default function HomePage() {
 
                       <p className="mt-4 line-clamp-3 leading-7 text-stone-600">
                         {item.description ||
-                          "Discover a restorative wellness experience at Shanti."}
+                          "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences."}
                       </p>
 
                       <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-stone-100 pt-5">
@@ -579,7 +579,7 @@ export default function HomePage() {
 
                       <p className="mt-4 line-clamp-3 leading-7 text-stone-600">
                         {item.description ||
-                          "Discover a relaxing spa experience at Shanti."}
+                          "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences."}
                       </p>
 
                       <div className="mt-6 flex items-center justify-between gap-4 border-t border-stone-100 pt-5">
@@ -1291,7 +1291,7 @@ function PopularExperiences({
           <p className="line-clamp-2 leading-7 text-slate-600">
 
             {current.description ||
-              "Discover a restorative wellness experience at Shanti."}
+              "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences."}
 
           </p>
 

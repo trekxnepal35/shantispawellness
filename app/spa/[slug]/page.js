@@ -292,26 +292,26 @@ Array.isArray(page.images)
                 label: "Highlights",
                 icon: "⭐",
               },
-              {
-                id: "itinerary",
-                label: "Treatment Details",
-                icon: "✧",
-              },
-              {
-                id: "page-information",
-                label: "Information",
-                icon: "ℹ️",
-              },
-              {
-                id: "included",
-                label: "What's Included",
-                icon: "✓",
-              },
-              {
-                id: "excluded",
-                label: "What's Not Included",
-                icon: "×",
-              },
+              // {
+              //   id: "itinerary",
+              //   label: "Treatment Details",
+              //   icon: "✧",
+              // },
+              // {
+              //   id: "page-information",
+              //   label: "Information",
+              //   icon: "ℹ️",
+              // },
+              // {
+              //   id: "included",
+              //   label: "What's Included",
+              //   icon: "✓",
+              // },
+              // {
+              //   id: "excluded",
+              //   label: "What's Not Included",
+              //   icon: "×",
+              // },
               {
                 id: "important-information",
                 label: "Important Information",

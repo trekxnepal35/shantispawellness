@@ -30,7 +30,7 @@ export const metadata = {
   },
 
   description:
-    "Experience relaxation and rejuvenation at Shanti Spa & Wellness, a welcoming spa in Thamel, Kathmandu, Nepal. Discover soothing spa treatments, massage therapies and holistic wellness experiences.",
+    "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
 
     icons: {
       icon: [
@@ -81,7 +81,7 @@ export const metadata = {
     title:
       "Shanti Spa & Wellness | Spa in Thamel, Kathmandu",
     description:
-      "Relax, recharge and reconnect at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal. Explore spa treatments, massage therapies and holistic wellness experiences.",
+      "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
     url: "/",
     images: [
       {
@@ -98,7 +98,7 @@ export const metadata = {
     title:
       "Shanti Spa & Wellness | Spa in Thamel, Kathmandu",
     description:
-      "Discover relaxing spa treatments, massage therapies and holistic wellness experiences in Thamel, Kathmandu, Nepal.",
+      "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
     images: ["/images/shanti-spa-hero.jpg"],
   },
 
@@ -439,7 +439,7 @@ export default async function RootLayout({
                 "Shanti Spa & Wellness",
 
               description:
-                "Experience relaxation and rejuvenation at Shanti Spa & Wellness in Thamel, Kathmandu, Nepal. Discover soothing spa treatments, massage therapies and holistic wellness experiences.",
+                "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
 
               url:
                 process.env.NEXT_PUBLIC_SITE_URL ||

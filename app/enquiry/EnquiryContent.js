@@ -588,7 +588,7 @@ export default function EnquiryContent() {
               ============================= */}
 
               <h2 className="text-xl font-bold text-gray-900 mt-10 mb-6">
-                Trip Information
+               Information
               </h2>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -644,7 +644,7 @@ export default function EnquiryContent() {
                   value={formData.message}
                   onChange={handleChange}
                   rows="6"
-                  placeholder="Tell us about your requirements, questions, group details, or anything else..."
+                  placeholder="Time window(8:00AM to 8:00PM),Tell us about your requirements, , questions, group details, or anything else..."
                   className="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none resize-y focus:ring-2 focus:ring-blue-500"
                 />
               </div>
@@ -661,7 +661,7 @@ export default function EnquiryContent() {
                 >
                   {submitting
                     ? "Sending Enquiry..."
-                    : "Send Enquiry"}
+                    : "Book This Treatment"}
                 </button>
               </div>
 
