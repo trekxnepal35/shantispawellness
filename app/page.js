@@ -974,7 +974,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-12 space-y-4">
-            {faqPage.faqs.slice(0, 10).map((faq, index) => (
+            {faqPage.faqs.slice(0, 6).map((faq, index) => (
               <details
                 key={index}
                 className="group rounded-xl border border-stone-200 bg-white p-6"
