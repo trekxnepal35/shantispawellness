@@ -998,7 +998,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          {faqPage.faqs.length > 10 && (
+          {faqPage.faqs.length > 6 && (
             <div className="mt-8 text-center">
               <Link
                 href="/faq"

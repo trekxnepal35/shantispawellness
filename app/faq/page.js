@@ -2,6 +2,50 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import RichTextContent from "../components/RichTextContent";
 
+export const metadata = {
+  title:
+    "Spa & Wellness FAQs | Shanti Spa and Wellness Kathmandu",
+
+  description:
+    "Find answers to frequently asked questions about massage treatments, Ayurvedic spa services, wellness packages, yoga, sauna, and relaxation at Shanti Spa and Wellness in Thamel, Kathmandu, Nepal.",
+
+  alternates: {
+    canonical: "/faq",
+  },
+
+  openGraph: {
+    title:
+      "Spa & Wellness FAQs | Shanti Spa and Wellness",
+
+    description:
+      "Learn about spa treatments, Deep Tissue Massage, Trekkers Massage, Hot Stone Massage, Ayurvedic treatments, Shanti wellness packages, and more in Thamel, Kathmandu.",
+
+    url: "/faq",
+    siteName: "Shanti Spa and Wellness",
+    locale: "en_US",
+    type: "website",
+
+    images: [
+      {
+        url: "/images/shanti-spa-wellness-og.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Shanti Spa and Wellness FAQ – Thamel, Kathmandu, Nepal",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "Spa & Wellness FAQs | Shanti Spa and Wellness",
+    description:
+      "Explore spa treatments, massage services, wellness packages, and frequently asked questions in Kathmandu, Nepal.",
+    images: ["/images/shanti-spa-wellness-og.jpg"],
+  },
+};
+
+
 async function getFaqsPage() {
     const baseUrl = process.env.baseUrl
     const FAQ_PAGE_ID = process.env.FAQ_PAGE_ID

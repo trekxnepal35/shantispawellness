@@ -355,7 +355,7 @@ export default async function RootLayout({
 
                   {/* Viber */}
                   <Link
-                    href="viberp://chat/?number=9851432432"
+                    href="viberp://chat/?number=9804995917"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-purple-600 text-2xl hover:scale-110 transition-transform"
