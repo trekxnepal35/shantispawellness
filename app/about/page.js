@@ -85,13 +85,6 @@ RESOLVE ABOUT PAGE IMAGE
 
         <div>
 
-          <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-blue-600">
-            Who We Are
-          </p>
-
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Your Journey Begins Here
-          </h2>
 
           <div className="mt-6 text-justify space-y-5 text-base leading-7 text-gray-600">
 
@@ -101,6 +94,13 @@ RESOLVE ABOUT PAGE IMAGE
 
 
           </div>
+          <div>
+
+
+  <RichTextContent content={page.importantInformation} />
+
+
+</div>
 
         </div>
 
@@ -122,7 +122,7 @@ RESOLVE ABOUT PAGE IMAGE
               ) : (
                 <div className="flex h-full items-center justify-center">
                   <span className="text-sm text-gray-400">
-                    Nepal Himalayas
+                    Spa and Wellness
                   </span>
                 </div>
               )}
@@ -141,12 +141,9 @@ RESOLVE ABOUT PAGE IMAGE
 
               <div className="mx-auto  text-center">
 
-                <p className="text-sm font-semibold uppercase tracking-wider text-blue-600">
-                  What We Offer
-                </p>
 
                 <h2 className="mt-3 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                  Explore Nepal Your Way
+                Our Philosophy
                 </h2>
 
                 {/* <p className="mt-5 text-lg leading-8 text-gray-600"> */}
@@ -157,85 +154,7 @@ RESOLVE ABOUT PAGE IMAGE
               </div>
 
 
-              <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-
-
-                {/* TREKS */}
-
-                <div className="rounded-2xl bg-white p-7 shadow-sm ring-1 ring-gray-200">
-
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-xl">
-                    🏔️
-                  </div>
-
-                  <h3 className="mt-5 text-xl font-bold text-gray-900">
-                    Trekking
-                  </h3>
-
-                  <p className="mt-3 text-sm leading-6 text-gray-600">
-                    {page.inclusions?.[0] || ""}
-                  </p>
-
-                </div>
-
-
-                {/* TOURS */}
-
-                <div className="rounded-2xl bg-white p-7 shadow-sm ring-1 ring-gray-200">
-
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-xl">
-                    🛕
-                  </div>
-
-                  <h3 className="mt-5 text-xl font-bold text-gray-900">
-                    Tours
-                  </h3>
-
-                  <p className="mt-3 text-sm leading-6 text-gray-600">
-                    {page.inclusions[1] || ""}
-                  </p>
-
-                </div>
-
-
-                {/* CLIMBING */}
-
-                <div className="rounded-2xl bg-white p-7 shadow-sm ring-1 ring-gray-200">
-
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-xl">
-                    🧗
-                  </div>
-
-                  <h3 className="mt-5 text-xl font-bold text-gray-900">
-                    Climbing
-                  </h3>
-
-                  <p className="mt-3 text-sm leading-6 text-gray-600">
-                    {page.inclusions[2] || ""}
-                  </p>
-
-                </div>
-
-
-                {/* ADVENTURE */}
-
-                <div className="rounded-2xl bg-white p-7 shadow-sm ring-1 ring-gray-200">
-
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-xl">
-                    🪂
-                  </div>
-
-                  <h3 className="mt-5 text-xl font-bold text-gray-900">
-                    Adventure
-                  </h3>
-
-                  <p className="mt-3 text-sm leading-6 text-gray-600">
-                    {page.inclusions[3] || ""}
-                  </p>
-
-                </div>
-
-              </div>
+             
 
             </div>
 
@@ -255,87 +174,6 @@ RESOLVE ABOUT PAGE IMAGE
       WHY TRAVEL WITH US
   ======================================== */}
 
-    <section className="mx-auto max-w-full px-6 py-16 sm:px-8 lg:px-12 lg:py-24">
-
-      <div className="grid gap-12 lg:grid-cols-2 lg:items-start">
-
-        <div>
-
-          <p className="text-sm font-semibold uppercase tracking-wider text-blue-600">
-            Why Choose Us
-          </p>
-
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            More Than Just a Trip
-          </h2>
-
-          {/* <p className="whitespace-pre-line mt-5 text-base leading-7 text-gray-600"> */}
-            {/* {page.importantInformation} */}
-            <RichTextContent content={page.importantInformation} />
-          
-
-        </div>
-
-
-        <div className="grid gap-6 sm:grid-cols-2">
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-
-            <h3 className="text-lg font-bold text-gray-900">
-              Local Experience
-            </h3>
-
-            <p className="mt-2 text-sm leading-6 text-gray-600">
-              {page.exclusions[0] || ""}
-            </p>
-
-          </div>
-
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-
-            <h3 className="text-lg font-bold text-gray-900">
-              Personalized Journeys
-            </h3>
-
-            <p className="mt-2 text-sm leading-6 text-gray-600">
-              {page.exclusions[1] || ""}
-            </p>
-
-          </div>
-
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-
-            <h3 className="text-lg font-bold text-gray-900">
-              Responsible Travel
-            </h3>
-
-            <p className="mt-2 text-sm leading-6 text-gray-600">
-              {page.exclusions[2] || ""}
-            </p>
-
-          </div>
-
-
-          <div className="rounded-2xl border border-gray-200 p-6">
-
-            <h3 className="text-lg font-bold text-gray-900">
-              Memorable Experiences
-            </h3>
-
-            <p className="mt-2 text-sm leading-6 text-gray-600">
-              {page.exclusions[3] || ""}
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
 
     {/* ========================================
       CTA
@@ -344,42 +182,40 @@ RESOLVE ABOUT PAGE IMAGE
 
 <div className="mx-auto max-w-full overflow-hidden rounded-[2rem] bg-emerald-600 px-8 py-16 text-center shadow-xl sm:px-16">
 
-  <span className="text-sm font-bold uppercase tracking-[0.25em] text-emerald-100">
-    Start Your Adventure
-  </span>
+ 
 
 
   <h2 className="mx-auto mt-4  text-4xl font-black tracking-tight text-white sm:text-5xl">
 
-    Ready to explore Nepal?
+  Shanti Spa & Wellness
 
   </h2>
 
 
   <p className="mx-auto mt-6  text-lg leading-8 text-emerald-50">
 
-    Find your perfect trek or tour and begin planning
-    an unforgettable journey through the Himalayas.
+  Discover a peaceful space for relaxation and rejuvenation in Thamel, Kathmandu, Nepal. Experience soothing spa treatments, massage therapies and holistic wellness designed to restore balance to your body and mind.
 
   </p>
 
 
   <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
 
-    <Link
-      href="/treks"
-      className="rounded-full bg-white px-8 py-4 font-bold text-emerald-700 transition hover:-translate-y-1 hover:bg-slate-100"
-    >
-      Explore Treks
-    </Link>
 
+                <Link
+                  href="/spa"
+                  className="rounded-full bg-[#d8c29a] px-8 py-4 text-center text-sm font-bold uppercase tracking-wider text-[#26382f] transition hover:bg-white"
+                >
+                  Explore Spa
+                </Link>
 
-    <Link
-      href="/tours"
-      className="rounded-full border border-white/40 px-8 py-4 font-bold text-white transition hover:bg-white/10"
-    >
-      Explore Tours
-    </Link>
+                <Link
+                  href="/wellness"
+                  className="rounded-full border border-white/50 px-8 py-4 text-center text-sm font-bold uppercase tracking-wider text-white transition hover:bg-white hover:text-[#26382f]"
+                >
+                  Explore Wellness
+                </Link>
+     
 
   </div>
 
