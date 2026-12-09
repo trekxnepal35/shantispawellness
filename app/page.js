@@ -730,7 +730,7 @@ export default function HomePage() {
                         </span>
                       ))}
                     </div>
-                              {/* REVIEW MESSAGE */}
+                    {/* REVIEW MESSAGE */}
                     <div className="mt-5">
 
                       <p className="leading-8 text-stone-600">
@@ -742,7 +742,7 @@ export default function HomePage() {
                             : review.comment}
                         ”
                       </p>
-                
+
                       {review.comment.length > 100 && (
                         <button
                           onClick={() =>
@@ -804,12 +804,16 @@ export default function HomePage() {
 
                 <div className="mt-10 text-center">
                   <Link
-                    href="/feedback"
+                    href="https://g.page/r/CUFGIB9fnhEyEBM/review"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full border bg-[#d8c29a] border-gray-900 px-7 py-3 text-sm font-medium text-gray-900 transition hover:bg-gray-900 hover:text-white"
                   >
                     View All Customer Feedback
                     <span>↗</span>
+
                   </Link>
+
                 </div>
 
               </div>
