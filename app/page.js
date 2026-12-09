@@ -17,6 +17,8 @@ export default function HomePage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [googleReviews, setGoogleReviews] = useState([]);
+  const [expandedReviews, setExpandedReviews] = useState({});
+
 
   useEffect(() => {
     let active = true;
@@ -256,9 +258,9 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen bg-[#faf8f3] text-[#26382f]">
-     
+
       {/* HERO */}
-      <LocalBusinessSchema/>
+      <LocalBusinessSchema />
       <section className="relative flex min-h-[430px] items-center overflow-hidden bg-[#203b32]">
 
 
@@ -290,7 +292,7 @@ export default function HomePage() {
               </h1>
 
               <p className="mt-8 max-w-2xl text-justify text-lg leading-9 text-white/80 sm:text-xl">
-              Discover a peaceful space for relaxation and rejuvenation in Thamel, Kathmandu, Nepal. Experience soothing spa treatments, massage therapies and holistic wellness designed to restore balance to your body and mind.
+                Discover a peaceful space for relaxation and rejuvenation in Thamel, Kathmandu, Nepal. Experience soothing spa treatments, massage therapies and holistic wellness designed to restore balance to your body and mind.
               </p>
 
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
@@ -415,7 +417,7 @@ export default function HomePage() {
                 //   `/booking?experienceId=${encodeURIComponent(item._id)}` +
                 //   `&experienceType=wellness`;
 
-                  const bookingHref =
+                const bookingHref =
                   `/enquiry?experienceId=${encodeURIComponent(item._id)}` +
                   `&experienceType=wellness`;
 
@@ -728,10 +730,34 @@ export default function HomePage() {
                         </span>
                       ))}
                     </div>
+                              {/* REVIEW MESSAGE */}
+                    <div className="mt-5">
 
-                    <p className="mt-6 leading-8 text-stone-600">
-                      “{review.comment}”
-                    </p>
+                      <p className="leading-8 text-stone-600">
+                        “
+                        {expandedReviews[review._id]
+                          ? review.comment
+                          : review.comment.length > 100
+                            ? review.comment.slice(0, 100) + "..."
+                            : review.comment}
+                        ”
+                      </p>
+                
+                      {review.comment.length > 100 && (
+                        <button
+                          onClick={() =>
+                            setExpandedReviews((prev) => ({
+                              ...prev,
+                              [review._id]: !prev[review._id],
+                            }))
+                          }
+                          className="mt-2 text-sm font-semibold text-[#26382f] hover:text-[#e3a008] transition"
+                        >
+                          {expandedReviews[review._id] ? "Read Less" : "Read More"}
+                        </button>
+                      )}
+
+                    </div>
 
                     <div className="mt-8 border-t border-stone-100 pt-5">
 
@@ -842,11 +868,36 @@ export default function HomePage() {
                     </div>
 
 
+
                     {/* REVIEW MESSAGE */}
 
-                    <p className="mt-5 min-h-24 leading-8 text-stone-600">
-                      “{review.comment}”
-                    </p>
+                    <div className="mt-5">
+
+                      <p className="leading-8 text-stone-600">
+                        “
+                        {expandedReviews[review._id]
+                          ? review.comment
+                          : review.comment.length > 100
+                            ? review.comment.slice(0, 100) + "..."
+                            : review.comment}
+                        ”
+                      </p>
+
+                      {review.comment.length > 100 && (
+                        <button
+                          onClick={() =>
+                            setExpandedReviews((prev) => ({
+                              ...prev,
+                              [review._id]: !prev[review._id],
+                            }))
+                          }
+                          className="mt-2 text-sm font-semibold text-[#26382f] hover:text-[#e3a008] transition"
+                        >
+                          {expandedReviews[review._id] ? "Read Less" : "Read More"}
+                        </button>
+                      )}
+
+                    </div>
 
 
                     {/* GOOGLE LABEL */}
@@ -929,101 +980,101 @@ export default function HomePage() {
       <section className="bg-[#e9e3d6] px-6 py-24 text-white lg:px-8">
         <div className="mx-auto grid max-w-full gap-12 lg:grid-cols-2 lg:items-center">
           <div >
-          <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#92764c]">
-            Your Time. Your Wellbeing.
-          </p>
-
-          <h2 className="mx-auto mt-5 max-w-3xl text-4xl font-light leading-tight text-[#26382f] sm:text-5xl">
-            Begin Your Journey
-            <span className="block font-semibold italic">
-              Towards Balance.
-            </span>
-          </h2>
-
-          <p className="mx-auto text-justify mt-6 max-w-2xl leading-8 text-stone-600">
-            Discover a calmer way to care for yourself.
-            Explore Shanti wellness experiences and find the
-            treatment that feels right for you.
-          </p>
-
-          <Link
-            href="#experiences"
-            className="mt-9 inline-flex rounded-full bg-[#263f33] px-9 py-4 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-[#a58a5e]"
-          >
-            Explore Wellness Experiences
-          </Link>
-          </div>
-
-         
-             {/* FAQ */}
-      {faqPage?.faqs?.length > 0 && (
-        <section className="mx-auto max-w-5xl px-6 py-24 lg:px-8">
-          <div className="text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#a58a5e]">
-              Need To Know
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#92764c]">
+              Your Time. Your Wellbeing.
             </p>
 
-            <h2 className="mt-4 text-4xl font-light text-[#26382f] sm:text-5xl">
-              Frequently Asked Questions
+            <h2 className="mx-auto mt-5 max-w-3xl text-4xl font-light leading-tight text-[#26382f] sm:text-5xl">
+              Begin Your Journey
+              <span className="block font-semibold italic">
+                Towards Balance.
+              </span>
             </h2>
 
-            <p className="mt-5 leading-8 text-stone-600">
-              Helpful information to make your Shanti experience
-              comfortable and enjoyable.
+            <p className="mx-auto text-justify mt-6 max-w-2xl leading-8 text-stone-600">
+              Discover a calmer way to care for yourself.
+              Explore Shanti wellness experiences and find the
+              treatment that feels right for you.
             </p>
+
+            <Link
+              href="#experiences"
+              className="mt-9 inline-flex rounded-full bg-[#263f33] px-9 py-4 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-[#a58a5e]"
+            >
+              Explore Wellness Experiences
+            </Link>
           </div>
 
-          <div className="mt-12 space-y-4">
-            {faqPage.faqs.slice(0, 6).map((faq, index) => (
-              <details
-                key={index}
-                className="group rounded-xl border border-stone-200 bg-white p-6"
-              >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-semibold text-[#26382f]">
-                  <span>{faq.question}</span>
-                  <span className="text-2xl text-[#a58a5e] transition group-open:rotate-45">
-                    +
-                  </span>
-                </summary>
 
-                {faq.answer && (
-                  <div className="mt-5 border-t border-stone-100 pt-5">
-                    <RichTextContent
-                      content={faq.answer}
-                      className="prose max-w-none prose-p:leading-7 prose-p:text-stone-600 text-[#26382f]"
-                    />
-                  </div>
-                )}
-              </details>
-            ))}
-          </div>
+          {/* FAQ */}
+          {faqPage?.faqs?.length > 0 && (
+            <section className="mx-auto max-w-5xl px-6 py-24 lg:px-8">
+              <div className="text-center">
+                <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#a58a5e]">
+                  Need To Know
+                </p>
 
-          {faqPage.faqs.length > 6 && (
-            <div className="mt-8 text-center">
-              <Link
-                href="/faq"
-                className="font-bold text-[#92764c] hover:text-[#26382f]"
-              >
-                View More Questions →
-              </Link>
-            </div>
+                <h2 className="mt-4 text-4xl font-light text-[#26382f] sm:text-5xl">
+                  Frequently Asked Questions
+                </h2>
+
+                <p className="mt-5 leading-8 text-stone-600">
+                  Helpful information to make your Shanti experience
+                  comfortable and enjoyable.
+                </p>
+              </div>
+
+              <div className="mt-12 space-y-4">
+                {faqPage.faqs.slice(0, 6).map((faq, index) => (
+                  <details
+                    key={index}
+                    className="group rounded-xl border border-stone-200 bg-white p-6"
+                  >
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-semibold text-[#26382f]">
+                      <span>{faq.question}</span>
+                      <span className="text-2xl text-[#a58a5e] transition group-open:rotate-45">
+                        +
+                      </span>
+                    </summary>
+
+                    {faq.answer && (
+                      <div className="mt-5 border-t border-stone-100 pt-5">
+                        <RichTextContent
+                          content={faq.answer}
+                          className="prose max-w-none prose-p:leading-7 prose-p:text-stone-600 text-[#26382f]"
+                        />
+                      </div>
+                    )}
+                  </details>
+                ))}
+              </div>
+
+              {faqPage.faqs.length > 6 && (
+                <div className="mt-8 text-center">
+                  <Link
+                    href="/faq"
+                    className="font-bold text-[#92764c] hover:text-[#26382f]"
+                  >
+                    View More Questions →
+                  </Link>
+                </div>
+              )}
+            </section>
           )}
-        </section>
-      )}
 
-            
 
-           
-         
+
+
+
         </div>
       </section>
 
-    
+
 
       {/* FINAL CTA */}
       <section className="px-6 pb-24 lg:px-8">
         <div className="mx-auto max-w-7xl rounded-3xl bg-[#e9e3d6] px-8 py-20 text-center sm:px-16">
-         
+
         </div>
       </section>
     </main>
