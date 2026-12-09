@@ -905,7 +905,7 @@ export default function HomePage() {
               </p>
 
               <a
-                href="https://g.page/r/CZ2LM8g6FlCTEBM/review"
+                href="https://g.page/r/CUFGIB9fnhEyEBM/review"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#26382f] px-8 py-4 text-sm font-semibold tracking-wide text-white transition duration-300 hover:bg-[#a58a5e]"
