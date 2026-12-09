@@ -698,10 +698,10 @@ export default function HomePage() {
               What Our Guests Say
             </h2>
 
-            <p className="mx-auto mt-5 max-w-2xl leading-8 text-stone-600">
+            {/* <p className="mx-auto mt-5 max-w-2xl leading-8 text-stone-600">
               Discover what our guests say about their spa treatments
               and wellness experiences at Shanti.
-            </p>
+            </p> */}
 
           </div>
 
