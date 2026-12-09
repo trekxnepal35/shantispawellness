@@ -158,8 +158,7 @@ export default function ContactPage() {
 
             <p className="mt-4 leading-7 text-gray-600">
               We are happy to answer your questions,
-              provide information, and help you plan
-              your next adventure.
+              provide information.
             </p>
 
             <div className="mt-8 space-y-6">

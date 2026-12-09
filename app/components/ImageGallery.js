@@ -572,7 +572,7 @@ PRELOAD ALL GALLERY IMAGES
           className="
             absolute
             left-5
-            top-5
+            top-15
             z-30
             rounded-full
             bg-black/50

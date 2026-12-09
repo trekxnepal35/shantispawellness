@@ -111,19 +111,19 @@ export async function generateMetadata({ params }) {
 
     alternates: page.seo?.canonicalUrl
       ? {
-          canonical: page.seo.canonicalUrl,
-        }
+        canonical: page.seo.canonicalUrl,
+      }
       : undefined,
 
     robots: page.seo?.noIndex
       ? {
-          index: false,
-          follow: false,
-        }
+        index: false,
+        follow: false,
+      }
       : {
-          index: true,
-          follow: true,
-        },
+        index: true,
+        follow: true,
+      },
 
     openGraph: {
       title: page.seo?.ogTitle || title,
@@ -157,30 +157,30 @@ export default async function SpaDetailPage({ params }) {
   */
 
   const spaImageUrl = await resolvePageImage(page);
-    /*
+  /*
 ========================================
 GALLERY IMAGES
 ========================================
 */
 
-const galleryImages =
-Array.isArray(page.images)
-  ? await Promise.all(
-      page.images.map(async (image) => {
+  const galleryImages =
+    Array.isArray(page.images)
+      ? await Promise.all(
+        page.images.map(async (image) => {
 
-        const url = await resolveImage(image);
+          const url = await resolveImage(image);
 
-        return {
-          url,
-          alt:
-            image.alt ||
-            page.title ||
-            "Spa image",
-        };
+          return {
+            url,
+            alt:
+              image.alt ||
+              page.title ||
+              "Spa image",
+          };
 
-      })
-    )
-  : [];
+        })
+      )
+      : [];
 
 
   /*
@@ -240,25 +240,7 @@ Array.isArray(page.images)
             SPA HERO
         ========================================= */}
 
-        <section className="bg-[#263f33] px-6 py-16 text-white sm:py-20 lg:py-24">
-          <div className="mx-auto max-w-full">
 
-            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[#d8c29a]">
-              Shanti Spa & Wellness
-            </p>
-
-            {/* <h1 className="mt-5 text-3xl font-light leading-tight sm:text-3xl lg:text-3xl">
-              {page.title}
-            </h1> */}
-
-            {page.description && (
-              <p className="mt-6  max-w-4xl text-base leading-8 text-white/80 sm:text-lg">
-                {page.description}
-              </p>
-            )}
-
-          </div>
-        </section>
 
 
         {/* =========================================
@@ -268,12 +250,25 @@ Array.isArray(page.images)
         <section className="mx-auto max-w-full px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
 
           {/* IMAGE GALLERY */}
+          <div className="relative">
 
-          <ImageGallery
-            images={galleryImages}
-            fallbackImage={spaImageUrl}
-            fallbackAlt={page.title}
-          />
+
+            <ImageGallery
+              images={galleryImages}
+              fallbackImage={spaImageUrl}
+              fallbackAlt={page.title}
+            />
+            <p className="absolute top-6 left-6 z-10 mt-6  max-w-4xl text-base leading-8 text-white/80 sm:text-lg">
+              Shanti Spa & Wellness
+            </p>
+            {page.description && (
+              <p
+                className="absolute top-1 left-6 z-10 rounded-md bg-black/40 px-4 py-2 text-sm font-semibold uppercase tracking-[0.25em] text-[#d8c29a] backdrop-blur-sm">
+                {page.description}
+              </p>
+            )}
+
+          </div>
 
 
           {/* =======================================
@@ -374,7 +369,7 @@ Array.isArray(page.images)
                     className="mt-8 rounded-2xl bg-white p-6 shadow-sm sm:p-10"
                   >
                     <h2 className="text-2xl font-bold text-[#26382f]">
-                     Highlights
+                      Highlights
                     </h2>
 
                     <RichTextContent
@@ -533,11 +528,10 @@ Array.isArray(page.images)
 
                   <Link
                     href={`/enquiry?experienceId=${page._id.toString()}&experienceType=${experienceType}`}
-                    className={`block rounded-lg border border-gray-300 px-4 py-3 text-center font-semibold text-gray-900 transition hover:bg-gray-100 ${
-                      canBook ? "mt-3" : "mt-6"
-                    }`}
+                    className={`block rounded-lg border border-gray-300 px-4 py-3 text-center font-semibold text-gray-900 transition hover:bg-gray-100 ${canBook ? "mt-3" : "mt-6"
+                      }`}
                   >
-                   Book This Treatment
+                    Book This Treatment
                   </Link>
 
                 </div>
