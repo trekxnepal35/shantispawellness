@@ -1194,8 +1194,7 @@ export default function SearchPageClient() {
 
             <p className="mt-4 text-base leading-7 text-slate-300 sm:text-lg">
 
-              Find treks, tours, climbing adventures,
-              and other experiences.
+              Find spa, wellness,and other experiences.
 
             </p>
 
@@ -1236,7 +1235,7 @@ export default function SearchPageClient() {
                       setCurrentPage(1);
 
                     }}
-                    placeholder="Search by trek, tour, destination..."
+                    placeholder="Search by Spa,Wellness..."
                     className="w-full rounded-xl border border-white/20 bg-white px-12 py-4 text-base text-gray-900 outline-none placeholder:text-gray-400 focus:border-white focus:ring-2 focus:ring-white/30"
                   />
 
@@ -1464,7 +1463,7 @@ export default function SearchPageClient() {
 
               {/* DIFFICULTY */}
 
-              <div>
+              {/* <div>
 
                 <label className="mb-2 block text-sm font-semibold text-gray-700">
 
@@ -1511,7 +1510,7 @@ export default function SearchPageClient() {
 
                 </select>
 
-              </div>
+              </div> */}
 
 
               {/* PRICE */}
