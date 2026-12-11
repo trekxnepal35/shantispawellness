@@ -391,7 +391,7 @@ export default async function BlogPage({
 
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue-400">
 
-            Travel Stories & Guides
+            Shanti Spa and Wellness
 
           </p>
 
@@ -405,8 +405,7 @@ export default async function BlogPage({
 
           <p className=" mt-5  text-base leading-7 text-gray-300 sm:text-lg">
 
-            Discover travel stories, trekking guides,
-            destination information, tips, and
+            Discover Shanti Spa and Wellness stories and
             experiences from Nepal.
 
           </p>
@@ -438,8 +437,8 @@ export default async function BlogPage({
 
               <p className="mt-3 text-gray-500">
 
-                Check back soon for new travel stories
-                and guides.
+                Check back soon for new Shanti Spa and Wellness stories.
+              
 
               </p>
 

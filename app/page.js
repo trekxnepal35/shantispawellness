@@ -278,6 +278,7 @@ export default function HomePage() {
           <div className="relative mx-auto w-full max-w-full px-6 py-28 lg:px-8 grid gap-12 lg:grid-cols-2 lg:items-center">
             {/* <div className="relative mx-auto w-full max-w-7xl px-6 py-28 lg:px-8"> */}
             <div className="max-w-3xl text-white">
+           
 
               <span className="inline-flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.3em] text-[#d9c49b]">
                 <span className="h-px w-10 bg-[#d9c49b] " />

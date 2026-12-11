@@ -24,13 +24,13 @@ WEBSITE METADATA
 export const metadata = {
   title: {
     default:
-      "Shanti Spa & Wellness | Spa in Thamel, Kathmandu, Nepal",
+      "Best Spa in Thamel, Kathmandu | Shanti Spa & Wellness",
     template:
       "%s | Shanti Spa & Wellness",
   },
 
   description:
-    "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
+    "Discover Shanti Spa & Wellness in Thamel, Kathmandu. Enjoy relaxing massage, Ayurvedic body massage, deep tissue therapy, hot stone massage and trekkers massage. Explore our treatments and book your spa experience.",
 
     icons: {
       icon: [
@@ -331,7 +331,7 @@ export default async function RootLayout({
 
                   {/* YouTube */}
                   <Link
-                    href="https://www.youtube.com/@FusionExpeditions"
+                    href="https://www.youtube.com/@keshavbasnet2165"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-red-600 text-2xl hover:scale-110 transition-transform"
@@ -354,7 +354,7 @@ export default async function RootLayout({
                   </Link>
 
                   {/* Viber */}
-                  <Link
+                  {/* <Link
                     href="viberp://chat/?number=9804995917"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -363,7 +363,7 @@ export default async function RootLayout({
                     <span>
                       <FaViber />
                     </span>
-                  </Link>
+                  </Link> */}
 
                   {/* TripAdvisor */}
                   <Link

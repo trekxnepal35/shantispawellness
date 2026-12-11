@@ -53,7 +53,7 @@ RESOLVE ABOUT PAGE IMAGE
   ======================================== */}
 
     <section className="relative overflow-hidden bg-gray-900">
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30" />
+      <div className="absolute inset-0 bg-gradient-to-r  from-black/80 via-black/60 to-black/30" />
 
       <div className="relative mx-auto max-w-full px-5 py-24 sm:px-10 lg:px-16 lg:py-32">
 
