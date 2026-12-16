@@ -247,7 +247,7 @@ GALLERY IMAGES
             MAIN PAGE CONTENT
         ========================================= */}
 
-        <section className="mx-auto max-w-full px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <section className="mx-auto max-w-full  px-4 py-6 sm:px-6 sm:py-10 lg:px-8">
 
           {/* IMAGE GALLERY */}
           <div className="relative">

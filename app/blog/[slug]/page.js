@@ -646,11 +646,10 @@ BLOG GALLERY IMAGES
             {featuredImageUrl && (
               <div
                 className="
-                          mx-auto
-                          mt-10
-                          overflow-hidden
-                          rounded-2xl
-                        "
+                relative aspect-[3/2]
+                  overflow-hidden
+                   bg-gray-200"
+                        
               >
                 <img
                   src={featuredImageUrl}
@@ -659,7 +658,8 @@ BLOG GALLERY IMAGES
                     "Blog image"
                   }
                   className="
-                            max-h-[300px]
+                           
+                            h-full 
                             w-full
                             object-cover
                           "

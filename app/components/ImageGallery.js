@@ -373,7 +373,7 @@ PRELOAD ALL GALLERY IMAGES
       ref={galleryRef}
       className={`
         relative
-        w-full
+        w-full        
         overflow-hidden
         bg-gray-900
         transition-[height]

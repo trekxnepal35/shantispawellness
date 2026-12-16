@@ -481,7 +481,7 @@ export default async function BlogPage({
                       href={`/blog/${blog.slug}`}
                     >
 
-                      <div className="relative h-56 overflow-hidden bg-gray-200">
+                      <div className="relative aspect-[3/2]  overflow-hidden bg-gray-200">
 
 
                       {blog.imageUrl ? (
@@ -493,7 +493,7 @@ export default async function BlogPage({
                               "Blog image"
                             }
                             className="
-                              h-full
+                              h-100
                               w-full
                               object-cover
                               transition
