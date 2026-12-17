@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import {FaWhatsapp,} from "react-icons/fa";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -28,6 +29,43 @@ export default function ContactPage() {
       ...previous,
       [name]: value,
     }));
+  }
+
+
+
+  function handleWhatsApp() {
+    if (!formData.name.trim()) {
+      setError("Please enter your name.");
+      return;
+    }
+
+    if (!formData.message.trim()) {
+      setError("Please enter your message.");
+      return;
+    }
+
+    setError("");
+    setSuccess("");
+
+    const whatsappNumber = "9779804995917";
+
+    const whatsappMessage = `
+Hello,
+
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Subject: ${formData.subject}
+
+Message:
+${formData.message}
+  `;
+
+    const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+      whatsappMessage
+    )}`;
+
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
   }
 
   /*
@@ -95,7 +133,7 @@ export default function ContactPage() {
 
       setSuccess(
         data.message ||
-          "Your message has been sent successfully."
+        "Your message has been sent successfully."
       );
 
       setFormData({
@@ -110,7 +148,7 @@ export default function ContactPage() {
 
       setError(
         error.message ||
-          "Something went wrong. Please try again."
+        "Something went wrong. Please try again."
       );
     } finally {
       setLoading(false);
@@ -358,13 +396,25 @@ export default function ContactPage() {
 
               {/* SUBMIT */}
 
-              <button
+              {/* <button
                 type="submit"
                 disabled={loading}
                 className="w-full rounded-lg bg-gray-900 px-6 py-3.5 font-semibold text-white transition hover:bg-gray-800 disabled:cursor-not-allowed disabled:opacity-60 md:w-auto"
               >
                 {loading ? "Sending..." : "Send Message"}
+              </button> */}
+
+              <button
+                type="button"
+                onClick={handleWhatsApp}
+                className="w-full rounded-lg bg-green-600 px-6 py-3.5 font-semibold text-white transition hover:bg-green-700 md:ml-3 md:w-auto"
+              >
+                <span className="flex items-center justify-center gap-2">
+                
+                  Send via WhatsApp <FaWhatsapp />
+                </span>
               </button>
+               
             </form>
           </div>
         </div>

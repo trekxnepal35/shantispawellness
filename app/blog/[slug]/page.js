@@ -124,7 +124,7 @@ export async function generateMetadata({ params }) {
   const description =
     seo.metaDescription?.trim() ||
     blog.description?.trim() ||
-    "Read trekking guides, travel stories, and useful travel tips from Shanti Spa and Wellness.";
+    "Discover relaxing spa yoga and wellness experiences at Shanti Spa & Wellness in Kathmandu. Visit Hotel Tradition and Spa, The Malla Hotel, and Kantipur Village Hotel.";
 
   const keywords = Array.isArray(seo.keywords)
     ? seo.keywords.filter(

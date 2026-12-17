@@ -7,9 +7,7 @@ export default function AdminDashboard() {
   const [stats, setStats] = useState({
     pages: 0,
     regions: 0,
-    bookings: 0,
-    treks: 0,
-    tours: 0,
+    bookings: 0,   
     pageTypes: 0,
     departures: 0,
     openDepartures: 0,
@@ -29,9 +27,7 @@ export default function AdminDashboard() {
         const responses = await Promise.all([
           fetch("/api/pages", { cache: "no-store" }),
           fetch("/api/regions", { cache: "no-store" }),
-          fetch("/api/bookings", { cache: "no-store" }),
-          fetch("/api/treks", { cache: "no-store" }),
-          fetch("/api/tours", { cache: "no-store" }),
+          fetch("/api/bookings", { cache: "no-store" }),         
           fetch("/api/page-types", { cache: "no-store" }),
           fetch("/api/admin/departures", { cache: "no-store" }),
         ]);
@@ -39,9 +35,7 @@ export default function AdminDashboard() {
         const [
           pagesResponse,
           regionsResponse,
-          bookingsResponse,
-          treksResponse,
-          toursResponse,
+          bookingsResponse,       
           pageTypesResponse,
           departuresResponse,
         ] = responses;
@@ -49,9 +43,7 @@ export default function AdminDashboard() {
         const [
           pagesData,
           regionsData,
-          bookingsData,
-          treksData,
-          toursData,
+          bookingsData,          
           pageTypesData,
           departuresData,
         ] = await Promise.all(
@@ -77,14 +69,7 @@ export default function AdminDashboard() {
         const bookings = Array.isArray(bookingsData.data)
           ? bookingsData.data
           : [];
-
-        const treks = Array.isArray(treksData.data)
-          ? treksData.data
-          : [];
-
-        const tours = Array.isArray(toursData.data)
-          ? toursData.data
-          : [];
+      
 
         const pageTypes = Array.isArray(pageTypesData.data)
           ? pageTypesData.data
@@ -97,9 +82,7 @@ export default function AdminDashboard() {
         setStats({
           pages: pages.length,
           regions: regions.length,
-          bookings: bookings.length,
-          treks: treks.length,
-          tours: tours.length,
+          bookings: bookings.length,        
           pageTypes: pageTypes.length,
           departures: departures.length,
           openDepartures: departures.filter(
@@ -142,20 +125,7 @@ export default function AdminDashboard() {
       href: "/admin/regions",
       icon: "🌄",
     },
-    {
-      title: "Treks",
-      value: stats.treks,
-      description: "Manage trekking packages",
-      href: "/admin/pages?type=trek",
-      icon: "🥾",
-    },
-    {
-      title: "Tours",
-      value: stats.tours,
-      description: "Manage tour packages",
-      href: "/admin/pages?type=tour",
-      icon: "🏔️",
-    },
+  
     {
       title: "Reservations",
       value: stats.bookings,

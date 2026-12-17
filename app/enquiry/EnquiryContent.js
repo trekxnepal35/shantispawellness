@@ -198,6 +198,71 @@ export default function EnquiryContent() {
     }));
   }
 
+
+  /*
+  =========================================
+  SEND ENQUIRY VIA WHATSAPP
+  =========================================
+  */
+
+  function handleWhatsApp() {
+    setError("");
+
+    if (!experience?._id) {
+      setError("Experience information is missing.");
+      return;
+    }
+
+    if (!formData.name.trim()) {
+      setError("Please enter your full name.");
+      return;
+    }
+
+    if (!formData.phone.trim()) {
+      setError("Please enter your phone number.");
+      return;
+    }
+
+    const whatsappNumber = "9779804995917";
+
+    const whatsappMessage = `
+Hello Shanti Spa & Wellness,
+
+I would like to enquire about the following treatment:
+
+Treatment: ${experience.title}
+Type: ${experienceTypeName}
+
+Customer Information:
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Country: ${formData.country}
+
+Service Location: ${formData.location}
+
+Booking Information:
+Number of People: ${formData.numberOfPeople}
+Preferred Date: ${formData.preferredDate || "Not specified"}
+
+Additional Message:
+${formData.message || "No additional message"}
+
+Thank you.
+    `;
+
+    const whatsappURL =
+      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+        whatsappMessage
+      )}`;
+
+    window.open(
+      whatsappURL,
+      "_blank",
+      "noopener,noreferrer"
+    );
+  }
+
   /*
   =========================================
   SUBMIT
@@ -239,7 +304,7 @@ export default function EnquiryContent() {
             phone: formData.phone,
 
             country: formData.country,
-            
+
             location: formData.location,
 
             numberOfPeople:
@@ -588,7 +653,7 @@ export default function EnquiryContent() {
               ============================= */}
 
               <h2 className="text-xl font-bold text-gray-900 mt-10 mb-6">
-               Information
+                Information
               </h2>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -650,11 +715,11 @@ export default function EnquiryContent() {
               </div>
 
               {/* ============================
-                  SUBMIT
+                  SUBMIT BUTTONS
               ============================= */}
 
               <div className="mt-8">
-                <button
+                {/* <button
                   type="submit"
                   disabled={submitting}
                   className="w-full bg-blue-600 text-white font-semibold px-6 py-4 rounded-lg hover:bg-blue-700 transition disabled:opacity-60 disabled:cursor-not-allowed"
@@ -662,13 +727,41 @@ export default function EnquiryContent() {
                   {submitting
                     ? "Sending Enquiry..."
                     : "Book This Treatment"}
+                </button> */}
+
+                {/* WHATSAPP ENQUIRY */}
+
+                <button
+                  type="button"
+                  onClick={handleWhatsApp}
+                  className="w-full bg-green-600 text-white font-semibold px-6 py-4 rounded-lg hover:bg-green-700 transition flex items-center justify-center gap-2"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    className="w-5 h-5"
+                  >
+                    <path d="M12.04 2C6.53 2 2.04 6.49 2.04 12c0 1.77.47 3.43 1.29 4.87L2 22l5.26-1.38A9.95 9.95 0 0 0 12.04 22c5.52 0 10-4.49 10-10s-4.48-10-10-10Zm0 18.2c-1.54 0-3.05-.41-4.36-1.18l-.31-.18-3.12.82.83-3.04-.2-.32A8.2 8.2 0 1 1 12.04 20.2Zm4.5-6.14c-.25-.12-1.48-.73-1.71-.81-.23-.08-.4-.12-.56.12-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.12-1.05-.39-2-.1-.74-.66-1.23-1.47-1.38-.1-.14-.24-.15-.45-.5-.15-.35-.03-.36.09-.47.12-.12.25-.31.37-.46.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.9 2.4 1.03 2.56c.12.16 1.77 2.7 4.3 3.78.6.26 1.07.42 1.44.54.6.19 1.15.16 1.58.1.48-.07 1.48-.61 1.69-1.2.21-.59.21-1.1.15-1.2-.06-.11-.23-.17-.48-.29Z" />
+                  </svg>
+
+                  Send via WhatsApp
                 </button>
+
+
+
+                <p className="text-xs text-gray-500 text-center mt-4">
+                  By submitting this form, you are sending an enquiry
+                  to our team. WhatsApp messages must be sent manually
+                  after reviewing the pre-filled message.
+                </p>
+
               </div>
 
-              <p className="text-xs text-gray-500 text-center mt-4">
+              {/* <p className="text-xs text-gray-500 text-center mt-4">
                 By submitting this form, you are
                 sending an enquiry to our team.
-              </p>
+              </p> */}
 
             </form>
           </div>
