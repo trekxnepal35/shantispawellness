@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 import connectDB from "@/lib/mongodb";
 import Contact from "@/models/Contact";
 import { verifyAdminToken } from "@/lib/auth";
-import { sendEmail } from "@/lib/resend";
+
 
 /*
 ==================================================
@@ -171,44 +171,7 @@ export async function POST(request) {
       status: "new",
     });
 
-    /*
-==================================================
-SEND CONTACT EMAIL NOTIFICATION
-==================================================
-*/
 
-    try {
-      await sendEmail({
-        to: process.env.BOOKING_EMAIL,
-        replyTo: email.trim().toLowerCase(),
-
-        subject: `New Contact Message: ${subject.trim()}`,
-
-        text: `
-New Contact Form Submission
-
-Name: ${name.trim()}
-
-Email: ${email.trim()}
-
-Phone: ${phone ? phone.trim() : "Not provided"}
-
-Subject: ${subject.trim()}
-
-Message:
-${message.trim()}
-
---------------------------------
-Shanti Spa & Wellness
-Website Contact Form
-    `,
-      });
-
-      console.log("CONTACT EMAIL SENT SUCCESSFULLY");
-
-    } catch (emailError) {
-      console.error("CONTACT EMAIL ERROR:", emailError);
-    }
 
     /*
     ==============================================
