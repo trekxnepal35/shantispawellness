@@ -384,7 +384,7 @@ export default async function RootLayout({
                   </Link> */}
 
                   {/* TripAdvisor */}
-                  <Link
+                  {/* <Link
                     href="https://www.tripadvisor.com/Attraction_Review-g293890-d26247521-Reviews-Fusion_Expeditions-Kathmandu_Kathmandu_Valley_Bagmati_Zone_Central_Region.html"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -393,7 +393,7 @@ export default async function RootLayout({
                     <span>
                       <FaTripadvisor />
                     </span>
-                  </Link>
+                  </Link> */}
 
                 </div>
 
