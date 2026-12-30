@@ -362,7 +362,7 @@ export default async function RootLayout({
                   {/* WhatsApp */}
                   {/* WhatsApp */}
                   <Link
-                    href="https://api.whatsapp.com/send?phone=9804995917"
+                    href="https://api.whatsapp.com/send?phone=9779804995917"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-green-500 text-2xl hover:scale-110 transition-transform"
