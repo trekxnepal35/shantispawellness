@@ -457,7 +457,7 @@ export default async function RootLayout({
                 "Shanti Spa & Wellness",
 
               description:
-                "Shanti Spa & Wellness in Thamel, Kathmandu offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
+                "Shanti Spa & Wellness in Thamel, Kathmandu, Nepal  offers relaxing massage therapies, traditional Ayurvedic treatments, spa packages and holistic wellness experiences.",
 
               url:
                 process.env.NEXT_PUBLIC_SITE_URL ||
